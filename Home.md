@@ -1,7 +1,7 @@
 
-#Project Sprite
+# Project Sprite
 
-##Team
+## Team
 
-    ###Development Team: 
+    ### Development Team: 
     Brak - Development Lead
